@@ -1,0 +1,47 @@
+{|border="1" cellspacing="0"
+!Key !! Description
+|-
+|SLASH || Show these keybindings onscreen
+|-
+|TAB || Switch layout for loop control (footswitch -> dance mat -> keyboard -> ...)
+|-
+|ESC ||	Exit freewheeling
+|-
+|INS ||	Increase master input volume
+|-
+|DEL ||	Decrease master input volume
+|-
+| BACKSPACE || Reset master input volume
+|-
+|HOME || Increase master output volume
+|-
+|END  || Decrease master output volume
+|-
+|BACKSLASH || Reset master output volume
+|-
+|F1 || Synchronize the pulse with the last recorded loop length
+|-
+|SPACE + F1 || Delete the pulse and all attached loops
+|-
+| F2  || Fix the pulse by tapping the downbeat
+|-
+| F11 || Toggle metronome
+|-
+| F3  || Toggle metronome (only in laptop-key-mode)
+|-
+| F12 || Select no pulse: free timing
+|-
+| F4  || Select no pulse: free timing (only in laptop-key-mode)
+|-
+| F7  || Save current scene of all loops
+|-
+| F8  || Save last recorded loop
+|-
+| a-z || loop triggers
+|-
+| b   || browse
+|-
+|SPACE + a-z || delete loops
+|-
+|(shift) [+/-] KP +/- || change browser item
+|}

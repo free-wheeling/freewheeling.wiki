@@ -1,0 +1,4 @@
+* [http://freewheeling.sourceforge.net/video/fw-tut1.avi Basics Tutorial - Levels, FluidSynth, One Loop]
+* [http://freewheeling.sourceforge.net/video/fw-tut2.avi Basics Tutorial - Using Freewheeling Live With Other Audio Apps]
+* [http://freewheeling.sourceforge.net/video/fw-tut3.avi Basics Tutorial - Grabbing that First Loop and Playing On It]
+* [http://freewheeling.sourceforge.net/video/fw-tut4.avi Basics Tutorial - New features / Multiple MIDI Outs / Scenes / Browsers / Renaming]

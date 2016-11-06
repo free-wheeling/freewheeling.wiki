@@ -1,0 +1,22 @@
+This is an article for users to submit their custom interfaces, layouts, patches, etc
+
+== Complete Example Interfaces ==
+''TODO: some fully functional, noob-friendly, drag-and-drop example interface files''
+
+== Misc. Configuration Snippets ==
+=== Layouts ===
+
+'''Layouts Included by Default:''' ''TODO: (is this still true?)''
+* ''TODO: THESE NEED FORMATTING''
+* [[BCF 2000]] - A configuration for the buttons of the BCF2000 B-Control Fader
+* [[Dancemats]] - A configuration for Freewheeling that adds an on-screen layout for two dance mats (by Danni).
+* [[FCB 1010]] - A configuration for the buttons of the FCB1010 MIDI Foot Controller
+* [[TriggerFinger]] - A configuration for the M-Audio Trigger Finger
+
+'''User-Contributed Layouts:''' (add your favorites here)
+
+=== Bindings ===
+''TODO:''
+
+=== Source Patches ===
+''TODO:''

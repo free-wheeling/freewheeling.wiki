@@ -1,0 +1,33 @@
+Freewheeling can be played with a lot of different controllers. For example QWERTY keyboards, mouses and MIDI keyboards. This requires the proper [[Configuring Freewheeling | Freewheeling configuration]] for your controllers. Inside the configuration we can link controller values to Freewheeling functionality. The default configuration is a good starting point.
+
+== Default key bindings ==
+
+While using freewheeling, you can press the / key to show the default key bindings.
+
+=== QWERTY keyboards ===
+
+Refer to this table for the [[Default Key Bindings]].
+
+=== Non-US and other keyboards ===
+
+What to do with non-QWERTY keyboards like AZERTY?
+
+== MIDI Controllers ==
+
+=== Controllers on the market ===
+
+[http://en.wikipedia.org/wiki/Midi_controller MIDI gear] like footswitches, pedalboards and mixers. In fact any MIDI device will work after you connect it to your midi-interface.
+Here are some controllers used by other Freewheelers:
+* [http://www.behringer.com/EN/Products/BCF2000.aspx Behringer B-CONTROL FADER BCF2000] Total Recall USB/MIDI Controller Desk with 8 Motorized Faders
+* [http://en.wikipedia.org/wiki/Dance_pad DDR Dancemats]
+* [http://www.behringer.com/EN/Products/1010.aspx Behringer FCB1010] MIDI Foot Controller with two Expression Pedals
+* [http://www.youtube.com/watch?v=y4wMo5xu828 M-Audio Trigger Finger] 16-Pad MIDI Drum Control Surface
+* [http://www.faderfox.de/mark/ Faderfox] MIDI control Surfaces
+If you configure the 1010 to use the MIDI Note function it sends a Note On upon pressing down a pedal and a Note Off (Note On 0, actually) upon releasing it. They are only 150$ and have 10 or so footswitches and 2 expression pedals. Remember that Freewheeling can be setup to respond to any MIDI message - not just noteon/noteoff, but also controller ranges or program changes.
+
+=== Create your own controller ===
+
+* home made [http://www.mattvenn.net/2007/04/12/making-a-usb-footpedal/ usb footpedal]
+* Here is a wearable [http://wearables.blu.org/keyglove.html keyglove] recipe
+* Complete guide to build custom [http://www.ucapps.de DIY MIDI controllers]
+* [http://arduino.cc/en/ Arduino]

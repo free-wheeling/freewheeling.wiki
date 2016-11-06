@@ -1,0 +1,27 @@
+== Ain't No Party Without Jack  ==
+
+Launch qjackctl and fweelin then match audio connections
+
+== Test your Setup ==
+
+* start jack
+* start freewheeling and make the jack connections (see above)
+* shout into the mic and you should see the level meters bump
+* press 'q' to start recording into the 'q' loop (there are lots of keys mapped to recording loops by default)
+* press 'q' again to stop recording and start looping
+* press 'f1' to grab the sync of the first loop, so all your subsequent loops will be synced up (if you want)
+* use the other keys to record more loops
+* turn them on and off with the loop keys 
+
+== A Simple Session ==
+
+* Think about the tempo of the tune that you wish to create.
+* Count out the tempo... 1 and 2 and 3 and 4 and 1 and 2 and 3 and 4 and ... - On beat '1', press 'F2'.
+* The next beat '1', press 'F2' again.
+* Your tempo is now set, notice the circular
+* Press 'F11' to turn on your metronome.
+* Any loops you start will begin in sync with the moment the circle fully closes.
+
+== A Complex Session ==
+
+http://quicktoots.linuxaudio.org/toots/freewheeling/

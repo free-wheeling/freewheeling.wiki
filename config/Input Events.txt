@@ -1,0 +1,90 @@
+Here is a table of recognized input events, their functions, and parameters for which you can Create Bindings specifying which [[Output Events]] you would like to occour in response.
+
+The input matrix is flexible in that different types of input events can be routed to different output events. There is also a parameter routing that connects input parameters like MIDI note velocity to control parameters within FreeWheeling. For example, you can specify that the number of the note pressed controls which loop is triggered. These input events can also be used as output events. For example, we can trigger a series of MIDI controller changes
+when a QWERTY key is pressed.
+
+== Input Events Table ==
+
+Event "key"
+  binding input="key" conditions="keydown=1 and key=space"
+
+    A keyboard key is pressed or released.
+    "keydown": 1 if key was pressed, otherwise 0
+    "key": Name or number of the key (see above table)
+
+Event "midicontroller"
+  binding input="midicontroller"
+          conditions="controlnum=64 and midichannel=0 and controlval=64>127"
+
+    A MIDI controller is changed.
+    "outport": # of MIDI output to echo event to (1 is the first port)
+    "midichannel": Channel of event (0 is the first channel)
+    "controlnum": Number of control change
+    "controlval": Value of control change
+    "routethroughpatch": 1 sends this MIDI message through the port/channel(s) given by the current patch. 
+                         0 sends this message as described by outport/midichannel.
+
+Event "midikey"
+  binding input="midikey"
+          conditions="keydown=1 and midichannel=0 and notenum=VAR_noterange and velocity=1>127"
+
+    A MIDI note is pressed or released.
+    "outport": # of MIDI output to echo event to (1 is the first port)
+    "keydown": 1 if note is pressed, 0 if note is released
+    "midichannel": Channel of event (0 is the first channel)
+    "notenum": Number of note
+    "velocity": Velocity of noteon/noteoff
+    "routethroughpatch": 1 sends this MIDI message through the port/channel(s) given by the current patch. 
+                         0 sends this message as described by outport/midichannel.
+
+Event "midichannelpressure"
+  binding input="midichannelpressure"
+          conditions="midichannel=0 and pressureval=64"
+
+    A MIDI channel pressure (channel aftertouch) message.
+    "outport": # of MIDI output to echo event to (1 is the first port)
+    "midichannel": Channel of event (0 is the first channel)
+    "pressureval": Pressure of keys
+    "routethroughpatch": 1 sends this MIDI message through the port/channel(s) given by the current patch. 
+                         0 sends this message as described by outport/midichannel.
+
+Event "midiprogramchange"
+  binding input="midiprogramchange"
+          conditions="midichannel=0 and programval=64"
+
+    A MIDI program change message.
+    "outport": # of MIDI output to echo event to (1 is the first port)
+    "midichannel": Channel of event (0 is the first channel)
+    "programval": Program change #
+    "routethroughpatch": 1 sends this MIDI message through the port/channel(s) given by the current patch. 
+                         0 sends this message as described by outport/midichannel.
+
+Event "midipitchbend"
+  binding input="midipitchbend"
+          conditions="midichannel=0 and pitchval=6000"
+
+    A MIDI pitch bend message.
+    "outport": # of MIDI output to echo event to (1 is the first port)
+    "midichannel": Channel of event (0 is the first channel)
+    "pitchval": Pitch bender value
+    "routethroughpatch": 1 sends this MIDI message through the port/channel(s) given by the current patch. 
+                         0 sends this message as described by outport/midichannel.
+
+Event "joybutton"
+  binding input="joybutton"
+          conditions="joystick=1 and button=3 and down=1"
+
+    A joystick button has been moved.
+    "joystick": # of the joystick 
+    "button":   # of the button
+    "down":     1 if button is down, 0 if button is up
+
+Event "start-freewheeling"
+  binding input="start-freewheeling"
+
+    FreeWheeling has just been started.
+
+Event "go-sub"
+  binding input="go-sub"
+
+    Subroutine is being invoked- see "go-sub" in output events.
