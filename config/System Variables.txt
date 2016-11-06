@@ -1,0 +1,99 @@
+The following read-only system variables may be used in your configurations. They are internal to FreeWheeling and are globally available. You can not change the value of these variables with events like ''set-variable'' and ''toggle-variable''. System variables have special events like ''set-master-in-volume'' for control.
+
+== Variables ==
+
+SYSTEM_midi_transpose - 
+  semitones of current MIDI transpose - 
+  affects all outgoing MIDI events to FluidSynth and the 
+  external MIDI output port
+                    
+SYSTEM_master_in_volume -
+  master input volume - 1.0 is full scale
+
+SYSTEM_master_out_volume
+  master output volume - 1.0 is full scale
+
+SYSTEM_cur_pitchbend
+  current value of MIDI pitchbender before offset
+
+SYSTEM_bender_tune -
+  current offset of MIDI pitchbender (see set-midi-tuning)
+
+SYSTEM_cur_limiter_gain -
+  current autolimiter gain - changes as audio levels change
+  it's actually more of a soft compressor
+
+SYSTEM_audio_cpu_load -
+  current audio CPU load
+
+SYSTEM_sync_active -
+  nonzero if transport sync is sending or receiving beats/bars/ticks
+  This will happen whenever you have a pulse, or if another audio app
+  is transmitting sync information.
+
+SYSTEM_sync_transmit -
+  nonzero if Freewheeling is transmitting sync information
+  By default, Freewheeling tries to become timebase master.
+  When the transport starts rolling, FW will transmit sync information.
+  If another app is master, FW will receive sync information.
+
+SYSTEM_midisync_transmit -
+  nonzero if Freewheeling is transmitting MIDI sync information.
+
+SYSTEM_fluidsynth_enabled -
+  is FluidSynth enabled?
+
+SYSTEM_num_help_pages - 
+  number of help pages available
+  
+SYSTEM_num_loops_in_map -
+  total number of loops in the whole map
+
+SYSTEM_num_recording_loops_in_map -
+  total number of loops currently recording or overdubbing in map
+  watch this to see if you have runaway loops recording
+
+SYSTEM_num_patchbanks -
+  total number of patch banks defined in configuration
+
+SYSTEM_cur_patchbank_tag -
+  tag for currently selected patchbank-
+  You can use this to change Freewheeling's behavior depending on
+  which patchbank is selected.
+
+SYSTEM_loopid_lastrecord_0
+SYSTEM_loopid_lastrecord_1
+SYSTEM_loopid_lastrecord_2 ... -
+  loop ids for those loops last recorded -
+  lastrecord_0 is the most recently recorded loop, and so on..
+  the number of last record appears under loops, so you can see
+  which loops were recorded more recently
+
+SYSTEM_in_1_volume
+SYSTEM_in_2_volume ... -
+  current volumes for given inputs - up to the number of inputs you have
+  defined
+
+SYSTEM_in_1_record 
+SYSTEM_in_2_record ... -
+  flag for each input that tells us whether the input is set to record
+
+SYSTEM_num_midi_outs
+  number of MIDI outputs you have defined
+
+SYSTEM_snapshot_page_firstidx
+  index of the first snapshot on the currently visible page of snapshots
+
+SYSTEM_num_switchable_interfaces
+  number of switchable interfaces defined
+SYSTEM_cur_switchable_interface
+  index of switchable interface currently selected
+
+== Browser types ==
+
+BROWSE_patch
+  Patch browser
+BROWSE_loop
+  Loop browser- loads loops from disk
+BROWSE_scene
+  Scene browser- loads scenes from disk
