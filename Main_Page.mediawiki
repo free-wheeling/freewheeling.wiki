@@ -18,7 +18,7 @@ Freewheeling provides a highly configurable, intuitive, and fluid user interface
 
 Freewheeling allows us to build repetitive grooves by sampling and directing loops from within spirited improvisation. It works because, down to the core, it's built around improv. We leave mice and menus, and dive into our own process of making sound. The principle author of Freewheeling is JP Mercury. Freewheeling was also originally a Max/MSP external.
 
-=== [[Technical Features]] ===
+=== Technical Details ===
 
 Freewheeling runs under Mac OS X (PPC/Intel) and GNU/Linux (PC/Mac) using the [http://http://jackaudio.org Jack Audio Connection Kit], and is open source software, released under the GNU GPL license. The ChangeLog is a good resource, because all major new features have been documented there. It is humble enough to run on modest hardware but can take advantage of the gobs of RAM on modern machines as well. The only limits are your imagination.
 
@@ -63,7 +63,7 @@ Pre-compiled Freewheeling binaries are available for several of today's most pop
 * [[Freewheeling Video Tutorials]] - watch freewheeling in action
 * [[Controlling Freewheeling]] - using external midi devices
 * [[Default Key Bindings]] - what did I just pressed?
-* [[Tips and Tricks for Studio and Live use]]
+* [[Tips and Tricks for Studio and Live Use]]
 
 NOTE: You'll also need jackd and a way to configure it (like qjackctl). To get qjackctl and freewheeling running, you may also have to do:
   audo modprobe snd-seq-oss
