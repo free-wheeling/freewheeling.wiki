@@ -1,3 +1,13 @@
+<!-- Copyright (c) 2005-2011 JP Mercury
+     Copyright (c) 2011, 2016 bill-auger
+     Permission is granted to copy, distribute and/or modify this document
+     under the terms of the GNU Free Documentation License, Version 1.2
+     or any later version published by the Free Software Foundation;
+     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+     A copy of the license is included in the section entitled "GNU
+     Free Documentation License". -->
+
+
 == Example Freewheeling Setups ==
 
 === JP Mercury ===
@@ -13,7 +23,7 @@ My solution is to set up a pulse or a little rhythm and have people work around 
 
 === Hitmuri ===
 
-[http://www.hitmuri.com Hitmuri], a French drummer, uses an extensive customized setup with the motorized faderbox BCF2000. He also uses a footswitch. He explains his setup in words and [http://hitmuri.net/hitmuri/index.php?n=En.Videos video].
+[http://hitmuri.net/ Hitmuri], a French drummer, uses an extensive customized setup with the motorized faderbox BCF2000 and a footswitch.
 
 "I use a midi-triggered drumkit, an electronic pad, a midi-usb controller and a laptop with the Fedora Core GNU/linux distribution and the Planet ccrma packages. All the programs are linked together with the JACK sound server. Midi notes from the drumkit and the pad go into the Tapeutape sampler, the sounds then go through an effects box called Jack-Rack, and I can change the effects' values with the controller. Then everything comes into the live-looper called Freewheeling which allows me to record loops one by one, all synchronized with the first one. I can then change the volumes, start/stop with the controller (and with an electronic pad to play fills and variations, watch the last part of the video) and delete those loops."
 
@@ -21,7 +31,6 @@ My solution is to set up a pulse or a little rhythm and have people work around 
 
 "Just posting about my recent efforts with your rather excellent program. I have been involved with a puppet show that is performed by children and is designed to promote acceptance of cultural diversity.
 I chose Freewheeling to do the sound effects because I figured I could have the kids trigger each sound effect by pushing a labeled trigger on the dance mat. It turns out that the children while they love playing with the setup - already are quite tied up in the show so I have ended up triggering the sound effects myself. I hope to post pictures in the near future."
-
 
 === Matthew ===
 

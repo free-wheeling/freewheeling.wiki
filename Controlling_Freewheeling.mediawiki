@@ -1,4 +1,14 @@
-Freewheeling can be played with a lot of different controllers. For example QWERTY keyboards, mouses and MIDI keyboards. This requires the proper [[Configuring Freewheeling | Freewheeling configuration]] for your controllers. Inside the configuration we can link controller values to Freewheeling functionality. The default configuration is a good starting point.
+<!-- Copyright (c) 2005-2011 JP Mercury
+     Copyright (c) 2011, 2016 bill-auger
+     Permission is granted to copy, distribute and/or modify this document
+     under the terms of the GNU Free Documentation License, Version 1.2
+     or any later version published by the Free Software Foundation;
+     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+     A copy of the license is included in the section entitled "GNU
+     Free Documentation License". -->
+
+
+Freewheeling can be played with a lot of different controllers. For example QWERTY keyboards, mouses and MIDI keyboards. This requires the proper [[Configuration Basics | Freewheeling configuration]] for your controllers. Inside the configuration we can link controller values to Freewheeling functionality. The default configuration is a good starting point.
 
 == Default key bindings ==
 
@@ -10,7 +20,7 @@ Refer to this table for the [[Default Key Bindings]].
 
 === Non-US and other keyboards ===
 
-What to do with non-QWERTY keyboards like AZERTY?
+TODO: What to do with non-QWERTY keyboards like AZERTY?
 
 == MIDI Controllers ==
 
@@ -18,16 +28,17 @@ What to do with non-QWERTY keyboards like AZERTY?
 
 [http://en.wikipedia.org/wiki/Midi_controller MIDI gear] like footswitches, pedalboards and mixers. In fact any MIDI device will work after you connect it to your midi-interface.
 Here are some controllers used by other Freewheelers:
-* [http://www.behringer.com/EN/Products/BCF2000.aspx Behringer B-CONTROL FADER BCF2000] Total Recall USB/MIDI Controller Desk with 8 Motorized Faders
+* [http://www.music-group.com/Categories/Behringer/Computer-Audio/Desktop-Controllers/BCF2000/p/P0246 Behringer B-CONTROL FADER BCF2000] Total Recall USB/MIDI Controller Desk with 8 Motorized Faders
 * [http://en.wikipedia.org/wiki/Dance_pad DDR Dancemats]
-* [http://www.behringer.com/EN/Products/1010.aspx Behringer FCB1010] MIDI Foot Controller with two Expression Pedals
-* [http://www.youtube.com/watch?v=y4wMo5xu828 M-Audio Trigger Finger] 16-Pad MIDI Drum Control Surface
-* [http://www.faderfox.de/mark/ Faderfox] MIDI control Surfaces
+* [http://www.music-group.com/Categories/Behringer/Accessories/Midi-Foot-Controllers/FCB1010/p/P0089 Behringer FCB1010] MIDI Foot Controller with two Expression Pedals
+* [http://www.m-audio.com/products/view/trigger-finger-pro M-Audio Trigger Finger] 16-Pad MIDI Drum Control Surface
+* [http://www.faderfox.de/ Faderfox] MIDI control Surfaces
 If you configure the 1010 to use the MIDI Note function it sends a Note On upon pressing down a pedal and a Note Off (Note On 0, actually) upon releasing it. They are only 150$ and have 10 or so footswitches and 2 expression pedals. Remember that Freewheeling can be setup to respond to any MIDI message - not just noteon/noteoff, but also controller ranges or program changes.
 
 === Create your own controller ===
 
 * home made [http://www.mattvenn.net/2007/04/12/making-a-usb-footpedal/ usb footpedal]
-* Here is a wearable [http://wearables.blu.org/keyglove.html keyglove] recipe
+* Here is a wearable [http://wearables.blu.org/keyglove.html keyglove] recipe // TODO: dead link?
 * Complete guide to build custom [http://www.ucapps.de DIY MIDI controllers]
 * [http://arduino.cc/en/ Arduino]
+* (... add your favorites here ...)

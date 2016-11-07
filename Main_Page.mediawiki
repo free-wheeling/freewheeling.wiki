@@ -1,8 +1,20 @@
-'''Freewheeling is live looper software.'''
+<!-- Copyright (c) 2005-2011 JP Mercury
+     Copyright (c) 2011, 2016 bill-auger
+     Permission is granted to copy, distribute and/or modify this document
+     under the terms of the GNU Free Documentation License, Version 1.2
+     or any later version published by the Free Software Foundation;
+     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+     A copy of the license is included in the section entitled "GNU
+     Free Documentation License". -->
+
+
+[[freewheeling-logo-1.jpg | 48px | middle]]'''Freewheeling is live looper software.'''
 This wiki enables the Freewheeling community to collaborate on documentation. The main Freewheeling website can be found at:
 http://freewheeling.sourceforge.net/
 
 == Introduction to Freewheeling ==
+
+[[http://freewheeling.sourceforge.net/flo-051-looptray-t.png|link=]]
 
 === Free and Open Source Audio Tool for Live Looping ===
 Freewheeling provides a highly configurable, intuitive, and fluid user interface for instrumentalists to capture audio loops in real-time. Best way to understand Freewheeling?? [http://freewheeling.sourceforge.net/shots.shtml See and hear it] in action. [http://freewheeling.sourceforge.net/video/fw-demo1.avi Demo Video]
@@ -20,7 +32,7 @@ Freewheeling allows us to build repetitive grooves by sampling and directing loo
 
 === Technical Details ===
 
-Freewheeling runs under Mac OS X (PPC/Intel) and GNU/Linux (PC/Mac) using the [http://http://jackaudio.org Jack Audio Connection Kit], and is open source software, released under the GNU GPL license. The ChangeLog is a good resource, because all major new features have been documented there. It is humble enough to run on modest hardware but can take advantage of the gobs of RAM on modern machines as well. The only limits are your imagination.
+Freewheeling runs under GNU/Linux (PC/Mac) and Mac OS X (PPC/Intel) using the [http://http://jackaudio.org Jack Audio Connection Kit], and is Free and Open Source Software, released under the GNU GPL license. The ChangeLog is a good resource, because all major new features have been documented there. It is humble enough to run on modest hardware but can take advantage of the gobs of RAM on modern machines as well. The only limits are your imagination.
 
 '''Focus on the ideation process:'''
 * Freewheeling empowers the trance of immediate creativity by bringing us into a circular process. Time is utterly relative, and we are freed from the future-oriented mindset of product sequencing. If inspiration flows, later arranging and editing on a timeline can be done with other tools.
@@ -31,14 +43,14 @@ See the [[Technical Features]].
 
 === Downloading ===
 
-Pre-compiled Freewheeling binaries are available for several of today's most popular operating systems. If you prefer using your favorite graphical package manager (such as synaptic) or your distro's Add/Remove Software Control Panel, just search for and install the package named ''freewheeling'' or ''fweelin''.
+Pre-compiled Freewheeling binaries are available for several of today's popular operating systems. If you prefer using your favorite graphical package manager (such as synaptic) or your distro's Add/Remove Software Control Panel, search for a package named ''freewheeling'' or ''fweelin''.
 
-''NOTE: you may need to configure [[Third-Party Repositories]]''
-
-* Install with of of the [[OS Specific Installers]] - (recommended) Current version v0.6-1
-* Checkout the latest svn snapshot - (advanced) Latest version v0.6.1 - SVN
+* Install one of the [[OS Specific Installers]] - (recommended)
+* Debian, KxStudio, Mint, and Ubuntu users can download the sourecs with their package manager: - (advanced)
+  apt source freewheeling
+* Checkout the latest svn snapshot - (advanced)
   svn checkout http://freewheeling.svn.sourceforge.net/svnroot/freewheeling
-* or, [http://sourceforge.net/projects/freewheeling/files/freewheeling/ Download] a tarball - (advanced) Current version v0.6
+* or, [http://sourceforge.net/projects/freewheeling/files/freewheeling/ Download] a tarball - (advanced)
 
 === Installing ===
 * [[OS Specific Installers]] - (recommended)
@@ -51,29 +63,32 @@ Pre-compiled Freewheeling binaries are available for several of today's most pop
 * [[Configurations]] - a store for users to submit their custom interfaces, layouts, patches, etc
 
 === Troubleshooting and Support ===
-
-* [[Freewheeling FAQ]] - Freeq-wheely Asked Questions
-* [[Known Issues]] - resolutions to common pitfalls, snags, and glitches (notice i did not say bugs)
+* [[FAQS]] - Freeq-wheely Asked Questions
+* [[Known Issues]] - Resolutions to common pitfalls, snags, and glitches (notice i did not say bugs)
 * [[Freewheeling Users Mailing List]] - If you're looking for help with Freewheeling, your question may already be answered there. If not, feel free to join the mailing list and ask your question to the community.
-* [[Bug Reporting]] - ''TODO:''
+* [[https://sourceforge.net/p/freewheeling/mailman/freewheeling-user/ | Bug Reporting]] - Please reports bugs to the mailing list: https://sourceforge.net/p/freewheeling/mailman/freewheeling-user/ .
+* [[https://sourceforge.net/p/freewheeling/mailman/freewheeling-user/ | Feature Requests]] - Please join the mailing list: https://sourceforge.net/p/freewheeling/mailman/freewheeling-user/ .
+<!-- sourceforge tools
+* [[https://sourceforge.net/p/freewheeling/bugs/ | Bug Reporting]] - Please open a ticket on the sourceforge issue tracker: https://sourceforge.net/p/freewheeling/bugs/ .
+* [[https://sourceforge.net/p/freewheeling/discussion/ | Feature Requests]] - There is an open discussion forum on sourceforge: https://sourceforge.net/p/freewheeling/discussion/ .
+-->
 
 === Using ===
-
 * [[Quick Start Guide]] - handy defaults for the impatient user
 * [[Freewheeling Video Tutorials]] - watch freewheeling in action
 * [[Controlling Freewheeling]] - using external midi devices
 * [[Default Key Bindings]] - what did I just pressed?
 * [[Tips and Tricks for Studio and Live Use]]
-
-NOTE: You'll also need jackd and a way to configure it (like qjackctl). To get qjackctl and freewheeling running, you may also have to do:
-  audo modprobe snd-seq-oss
-NOTE: the jackd meta-package in the Ubuntu 10.10 Maverick repos installs jack2 v1.9.5 but jack1 v0.118 appears to be available also if your prefer (i suspect some apps may require this) ''TODO: (is it true that some apps will not run correctly on jack2?)''
+NOTE: You'll also need JACK and a way to configure it (such as qJackCtl or Cadence).
+A very easy way to setup a GNU/Linux audio workstation is by installing the Ubuntu-based [http://kxstudio.linuxaudio.org/Downloads KxStudio Operating System].
+Debian (and derrivatives such as Ubuntu and Mint) can transform their system into KxStudio simply by adding the [http://kxstudio.linuxaudio.org/Repositories KxStudio repos] and installing the 'kxstudio-meta-all' package.
+It is highly recommended that you install at least the 'kxstudio-default-settings' package which optimizes your system performance for real-time audio use.
 
 == The Freewheeling Community ==
 
 === Community Interaction ===
 * [[Music made with Freewheeling]]
-* [[Freewheeling Users Mailing List]] - technical support, new releases, shared ideas and music
+* [[Feature Requests | Freewheeling Users Mailing List]] - technical support, new releases, shared ideas and music
 
 === How can I help? ===
 * Submit or edit wiki articles
@@ -81,10 +96,7 @@ NOTE: the jackd meta-package in the Ubuntu 10.10 Maverick repos installs jack2 v
 * Submit screen casts demonstrating you interfaces or the advanced features of freewheeling
 * Submit audio/video creations to the [[Music made with Freewheeling]] article.
 
-=== Wiki Reconstruction ===
-* [[Wiki Reconstruction]] ''TODO: this article should be removed someday''
 
-== MediaWiki related resources ==
-* [http://www.mediawiki.org/wiki/Manual:Configuration_settings Configuration settings list]
-* [http://www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]
-* [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
+----
+<!-- mediawiki footer -->
+This wiki is available, modifiable, and shareable under the [http://www.gnu.org/licenses/old-licenses/fdl-1.2.txt | GNU Free Documentation License].

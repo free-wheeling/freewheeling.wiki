@@ -1,4 +1,14 @@
+<!-- Copyright (c) 2005-2011 JP Mercury
+     Copyright (c) 2011, 2016 bill-auger
+     Permission is granted to copy, distribute and/or modify this document
+     under the terms of the GNU Free Documentation License, Version 1.2
+     or any later version published by the Free Software Foundation;
+     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+     A copy of the license is included in the section entitled "GNU
+     Free Documentation License". -->
+
+
 Your source for support, information on new releases, shared ideas, and shared music.
 
 If you're looking for help with Freewheeling, your question may already be answered there. If not, feel free to join and ask your question to the community. Once you have received confirmation via email, simply send an email to [mailto:freewheeling-user@lists.sourceforge.net freewheeling-user@lists.sourceforge.net] and it will be forwarded to the members.
-* [https://lists.sourceforge.net/lists/listinfo/freewheeling-user Visit the freewheeling-user mailing list on sf.net]
+* [https://sourceforge.net/p/freewheeling/mailman/freewheeling-user/ Visit the freewheeling-user mailing list on sf.net]

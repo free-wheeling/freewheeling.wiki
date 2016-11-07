@@ -1,0 +1,121 @@
+<!-- Copyright (c) 2005-2011 JP Mercury
+     Copyright (c) 2011, 2016 bill-auger
+     Permission is granted to copy, distribute and/or modify this document
+     under the terms of the GNU Free Documentation License, Version 1.2
+     or any later version published by the Free Software Foundation;
+     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+     A copy of the license is included in the section entitled "GNU
+     Free Documentation License". -->
+
+
+<!-- Azerty keyboard layout -->
+  <layout id="1" name="PC Keyboard" scale=".97,1.0" pos="0.00,0.00"
+    label="0" elabel="1" show="0">
+
+  <element id="97" name="A" base="0.0,0.0" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="122" name="Z" base="0.1,0.0" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="101" name="E" base="0.2,0.0" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="114" name="R" base="0.3,0.0" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="116" name="T" base="0.4,0.0" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="121" name="Y" base="0.5,0.0" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="117" name="U" base="0.6,0.0" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="105" name="I" base="0.7,0.0" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="111" name="O" base="0.8,0.0" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="112" name="P" base="0.9,0.0" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+
+  <element id="113" name="Q" base="0.03,0.1" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="115" name="S" base="0.13,0.1" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="100" name="D" base="0.23,0.1" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="102" name="F" base="0.33,0.1" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="103" name="G" base="0.43,0.1" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="104" name="H" base="0.53,0.1" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="106" name="J" base="0.63,0.1" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="107" name="K" base="0.73,0.1" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="108" name="L" base="0.83,0.1" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="109" name="M" base="0.93,0.1" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+
+  <element id="119" name="W" base="0.06,0.2" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="120" name="X" base="0.16,0.2" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="99" name="C" base="0.26,0.2" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="118" name="V" base="0.36,0.2" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="98" name="B" base="0.46,0.2" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+  <element id="110" name="N" base="0.56,0.2" looppos="0.05,0.05"
+    loopsize="0.1" namepos="0.01,0.00">
+    <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
+  </element>
+</layout>
