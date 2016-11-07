@@ -1,8 +1,22 @@
+<!-- Copyright (c) 2005-2011 JP Mercury
+     Copyright (c) 2011, 2016 bill-auger
+
+     This file is part of the documentation for the Freewheeling program.
+
+     Permission is granted to copy, distribute and/or modify this document
+     under the terms of the GNU Free Documentation License, Version 1.2
+     or any later version published by the Free Software Foundation;
+     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+     A copy of the license is included in the section entitled "GNU
+     Free Documentation License". -->
+
+
 == Do I Need to Compile Freewheeling? ==
 
-Freewheeling binaries and dependencies are available for many of today's popular [[OS Specific Packages]] (for some distros you may have to configure some [[Third-Party Repositories]]).
-* NOTE: Most Ubuntu, Debian, Fedora, and Suze users will not need to compile. Try to install using [[OS Specific Packages]]
-  sudo apt-get install freewheeling
+[[OS Specific Packages | Freewheeling binaries]] and dependencies are available for many of today's popular operating systems in their package repositories (for some distros you may have to configure some third-party repositories).
+* NOTE: Most Debian, Fedora, KxStudio, Mint, OpenSuse, and Ubuntu users will not need to compile; but can simply install [[OS Specific Packages]].
+
+If your OS does not have Freewheeling in their repos you may still be able to download an installer package (.deb, .rpm, PKGBUILD, ebuild) for your system. See the [[OS Specific Packages]] page.  If not you can always compile freewheeling on most every GNU/Linux system.
 
 == Compiling ==
 
@@ -10,49 +24,48 @@ Packaging takes time, so the versions tend to lag a bit. If you need badly the l
 
 === Prerequisites ===
 
-Configure may warn you for missing libraries. For this to work properly, you need to have a number of other packages installed. You may need to configure [[Thirtd-Party Repositories]] for these commands to work on your system or download the [[Dependencies]] and compile them each manually. These are the actual packages you need to install in order to compile freewheeling on the following distros:
+The ./configure script may warn you for missing libraries. For this to work properly, you need to have a number of libraries installed. You may need to configure thirtd-party repositories for these commands to work on your system or download and compile some dependencies manually. These are the dependencies required to compile freewheeling on the following distros:
 
-* Fedora
- yum install libtool gcc-c++ gnutls-devel freetype-devel SDL_gfx-devel SDL_ttf-devel \
-  liblo-devel jack-audio-connection-kit-devel fluidsynth-devel libsndfile-devel \
-  libxml2-devel libICE-devel libvorbis-devel
-
-* Ubuntu 10.10
+* Debian, KxStudio, Mint, Ubuntu
   sudo apt-get build-dep freewheeling
 or,
-  sudo apt-get install subversion autoconf libgnutls-dev libfreetype6-dev \
-    libsdl-gfx1.2-dev libsdl-ttf2.0-dev liblo-dev libxml2-dev libvorbis-dev \
-    libsndfile1-dev libfluidsynth-dev libjack-jackd2-dev
+  sudo apt-get install libgnutls-dev libfreetype6-dev libsdl-gfx1.2-dev      \
+                       libsdl-ttf2.0-dev liblo-dev libxml2-dev libvorbis-dev \
+                       libsndfile1-dev libjack-jackd2-dev
 
-(...)
+* Fedora
+  su -c 'dnf install libtool gcc-c++ gnutls-devel freetype-devel SDL_gfx-devel   \
+                     SDL_ttf-devel liblo-devel jack-audio-connection-kit-devel   \
+                     libsndfile-devel libxml2-devel libICE-devel libvorbis-devel
 
-* NOTE: the jackd meta-package in the ubuntu 10.10 maverick repos installs jack2 v1.9.5 but jack1 v0.118 appears to be available also if your prefer - the dev package for jack1 is libjack-dev
-* NOTE: [http://www.gnu.org/software/autoconf/ autoconf] is optional unless you are compiling from svn. ''TODO: (is this true?)''
-* NOTE: the libfluidsynth dev package is optional unless you want to activate the integrated s/w synth. ''TODO: (is this true?)''
-  ''this from the original wiki:''
-    So, be sure to have the libfluidsynth-dev package, since FW will build without the synth if it's not present!
+* NOTE: If you want to use freewheeling's integrated software synthesizer, then you will also need to install the libfluidsynth development files (e.g. by installing the libfluidsynth-dev or fluidsynth-devel packages).
 
 === Compile ===
 
-[http://www.yesmagic.ca/fw-wiki#Getting_Started Download] and unpack the source tarball then run the following commands from your fresh ./freewheeling* directory: 
+Download and unpack the source tarball if necessary then cd into your fresh ./freewheeling* sources directory and run the following commands:
 
-from tarball: '' TODO: (is this true?) ''
+Most user should be able to compile with only these commands:
   ./configure
   make
   sudo make install
 
-from svn:
+Optional: The Freewheeling source code conforms to the GNU specification; so if you have autotools installed, you can reconfigure before compiling with:
   autoreconf -ivf
-  ./configure
-  make
-  sudo make install
 
-TODO: from the original wiki (is this still relevaent?)
-  You may not have the makefiles ready; to resolve this do: Run 'autoconf' and 'automake'.
-  If they complain, run 'autoheader' and 'autoreconf' and 'automake --add-missing'.
-  You should be able to compile any version this way.
+If there is a problem compiling, try installing autoconf and automake then run these commands to recreate the Makefiles:
+  autoconf
+  automake
+
+If they complain, run:
+  autoheader
+  autoreconf -ivf
+  automake --add-missing
+
+... then recompile as above.
+
+To launch Freewheeling from the command line, run:
+  fweelin
 
 == Troubleshooting ==
-(guess what, ''todo'')
 
-i suggest you scratch your head a few times then if you cannot resolve the issue on your own, post a message to the [https://lists.sourceforge.net/lists/listinfo/freewheeling-user freewheeling mailing list]
+First, scratch your head a few times and ask your favorite search engine for help. It is quite likely that your problem is a common one that is not specific to Freewheeling. If you cannot resolve the issue on your own in this way, please do send a message to the [https://sourceforge.net/p/freewheeling/mailman/freewheeling-user/ freewheeling mailing list].

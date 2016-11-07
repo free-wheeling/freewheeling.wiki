@@ -1,22 +1,35 @@
-This is an article for users to submit their custom interfaces, layouts, patches, etc
+<!-- Copyright (c) 2005-2011 JP Mercury
+     Copyright (c) 2011, 2016 bill-auger
 
-== Complete Example Interfaces ==
-''TODO: some fully functional, noob-friendly, drag-and-drop example interface files''
+     This file is part of the documentation for the Freewheeling program.
 
-== Misc. Configuration Snippets ==
+     Permission is granted to copy, distribute and/or modify this document
+     under the terms of the GNU Free Documentation License, Version 1.2
+     or any later version published by the Free Software Foundation;
+     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+     A copy of the license is included in the section entitled "GNU
+     Free Documentation License". -->
+
+
+This is an article for users to submit their custom interfaces, layouts, patches, etc.
+
 === Layouts ===
 
-'''Layouts Included by Default:''' ''TODO: (is this still true?)''
-* ''TODO: THESE NEED FORMATTING''
-* [[BCF 2000]] - A configuration for the buttons of the BCF2000 B-Control Fader
-* [[Dancemats]] - A configuration for Freewheeling that adds an on-screen layout for two dance mats (by Danni).
-* [[FCB 1010]] - A configuration for the buttons of the FCB1010 MIDI Foot Controller
-* [[TriggerFinger]] - A configuration for the M-Audio Trigger Finger
+'''Layouts Included by Default:'''
+* [[BCF2000]] - Visual layout for the BCF2000 B-Control Fader
+* [[FCB1010]] - Visual layout for the FCB1010 MIDI Foot Controller
+* [[TriggerFinger]] - Visual layout for the M-Audio Trigger Finger
 
-'''User-Contributed Layouts:''' (add your favorites here)
+'''User-Contributed Layouts:'''
+* [[Azerty Keyboard]] - Visual layout for Azerty Keyboards
+* [[Dancemats]] - Visual layout for two dance mats (by Danni).
+* (add your favorites here)
 
 === Bindings ===
-''TODO:''
 
-=== Source Patches ===
-''TODO:''
+* [[FCB1010 Azerty | FCB1010 mapped onto azerty keyboard]] - A configuration for loops to be accessed either through pedals or keyboard
+* (add your favorites here)
+
+=== Complete Interfaces ===
+''TODO: some fully functional, noob-friendly, drag-and-drop example interface files''
+* (add your favorites here)

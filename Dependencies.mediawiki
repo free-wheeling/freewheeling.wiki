@@ -1,35 +1,27 @@
+<!-- Copyright (c) 2005-2011 JP Mercury
+     Copyright (c) 2011, 2016 bill-auger
+
+     This file is part of the documentation for the Freewheeling program.
+
+     Permission is granted to copy, distribute and/or modify this document
+     under the terms of the GNU Free Documentation License, Version 1.2
+     or any later version published by the Free Software Foundation;
+     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+     A copy of the license is included in the section entitled "GNU
+     Free Documentation License". -->
+
+
 == Should I be concerned with dependencies? ==
-* '''Installing Freewheeling [[OS Specific Installers]]''' - Then read no more; you will not need this article.
-* '''Compiling Freewheeling with a Package Manager)''' - If your OS is listed in the [[Compiling]] article, simply run its corresponding command in a terminal. If not, the packages mentioned in this article will likely be found in your repos (or in [[Third-Party Repositories]]) but possibly with different but similar names and versions (note the subtle naming differences between the Fedora rpms and the Ubuntu debs). ''TODO: If the Freewheeling source is available in your repos you could simply install it (which will drag in all dependencies listed here and their dependencies automatically) (is this true?).
-* '''Compiling Dependencies''' - You should be aware that you will need to install several more programs to meet all dependencies. It is beyond the scope of this article to provide such an exhaustive list but this page should give you enough information to get you started establishing your dependency root-system.
+
+* '''Installing Freewheeling [[OS Specific Packages]]''' - Then read no more; you will not need this article.
+* '''Compiling Freewheeling with the help of a Package Manager''' - If your OS is listed in the [[Compiling]] article, simply run the corresponding commands in a terminal. If not, the packages mentioned in this article will likely be found in your repos (or in third-party repositories) but possibly with different but similar names and versions (note the subtle naming differences between the Debian .debs and the Fedora .rpms).
+* '''Compiling Dependencies''' - You should be aware that you will need to install several more programs to meet all dependencies. It is beyond the scope of this article to provide such an exhaustive list but this page should give you enough information to get you started planting your dependency tree.
 
 == The Big Picture ==
 
-The dependencies listed in the article are OS specific and mostly meta packages and dev packages that naturally depend on other programs/libraries that would be installed automatically by modern package managers or may be installed by default in the base disto; so not all of the build dependencies are listed here (nor their dependencies).
+The dependencies listed in the article are OS specific and depend on other programs/libraries that will normally be installed automatically by modern package managers or may be installed by default in the base disto; so not all of the build dependencies are listed here (nor their dependencies).
 
-* (yet??) ''TODO: until this section is complete, refer to the [http://packages.ubuntu.com/source/lucid/freewheeling Ubuntu Freewheeling Source Package Page] to see the immediate build deps.''
-
-== Build Dependencies <=v0.5.6 ??? ==
-''TODO: for v0.5.6 from the original wiki - (at what version would these no longer be sufficient? (better question - should we even be supporting versions <0.6)''
-
-Many came from the package install of 0.52. In addition, you need:
-* libfreetype6-dev
-* libxml2-dev
-* libjack-dev
-* libvorbis-dev
-* libsndfile2-dev 
-* libsdl, sdl-gfx, and sdl-ttf - see below
-
-libsdl notes:
-* uninstalled libsdl-ttf and libsdl-gfx with synaptic
-* downloaded, compiled, and installed libsdl from source
-* downloaded, compiled, and installed libsdl-gfx from source
-* downloaded, compiled, and installed libsdl-ttf2.0-dev from source 
-
-after installing libsdl-gfx I could compile freewheeling, but when I ran it I got a libSDL_gfx.so.0 not found So I made a symlink:
-  sudo ln -s /usr/lib/libSDL_gfx.so.4 /usr/lib/libSDL_gfx.so.0
-
-== Build Dependencies >=v0.6-1 ==
+== Build Dependencies for Freewheeling v0.6-1 ==
 
 ''TODO: first column could be links - and add more dists''
 {| border="1"
@@ -75,9 +67,9 @@ after installing libsdl-gfx I could compile freewheeling, but when I ran it I go
 |-
 | OR, libjack-dev || libjack-dev || jack-audio-connection-kit-devel
 |}
-''NOTE: only one of jackd or jackd2 is required if you have jack installed already you must get its corresponding dev pack''
+''NOTE: jackd and jackd2 but these are mutually exclusive. If you have JACK installed already then there are likely to be other programs depending on it and those may or may not work with the other version. In either case you should install the dev pack corresponding to your version.''
 
-== Binary Dependencies ''(for your reference)'' ==
+== Binary Dependencies ''(for reference)'' ==
 
 === Fedora 14 (fweelin-0.6-1.fc14.ccrma.i686.rpm) ===
 * libSDL-1.2.so.0

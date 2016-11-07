@@ -1,3 +1,16 @@
+<!-- Copyright (c) 2005-2011 JP Mercury
+     Copyright (c) 2011, 2016 bill-auger
+
+     This file is part of the documentation for the Freewheeling program.
+
+     Permission is granted to copy, distribute and/or modify this document
+     under the terms of the GNU Free Documentation License, Version 1.2
+     or any later version published by the Free Software Foundation;
+     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+     A copy of the license is included in the section entitled "GNU
+     Free Documentation License". -->
+
+
 This same information can be found in your ~/.fweelin/config-help.txt file ''TODO: (is this correct loc?)'' when FreeWheeling is installed and also in the ./src/ dir of the Freewheeling source code.
 
 == Reference Tables ==
@@ -12,13 +25,13 @@ This same information can be found in your ~/.fweelin/config-help.txt file ''TOD
 
 Each binding has two parts:
 
-* 1) What input event and conditions trigger the binding?
-* 2) What output event(s) are generated and what parameters are set for those events?
+* 1) Which input event and conditions trigger the binding?
+* 2) Which output event(s) are generated and what parameters are set for those events?
 
 For example:
 
   binding: input="key" conditions="key=escape and keydown=1"
-    output="exit-freewheeling"
+           output="exit-freewheeling"
 
 Is triggered when the escape key is pressed. The key must match "escape" and keydown must match "1" (the key is pressed, not released). The event generated under these conditions is "exit-freewheeling". No parameters are set.
 
@@ -29,8 +42,8 @@ In the above table of input events, you can see that there are different input t
 For example: This binding is for a MIDI keyboard with volume faders that transmit on different MIDI channels. Here, the volume faders are being used to fade loop levels:
 
   binding input="midicontroller" conditions="controlnum=7 and midichannel=0>15"
-    output="set-loop-amplifier"
-    parameters="loopid=midichannel+36 and amp=controlval/127*2"
+          output="set-loop-amplifier"
+          parameters="loopid=midichannel+36 and amp=controlval/127*2"
 
 This binding is triggered when MIDI controller 7 (volume) changes are received on channels 0-15. Event "set-loop-amplifier" is generated (to change the volume of a given loop). The loop given is "midichannel+36". The volume to set the loop to is "controlval/127*2". So, a MIDI controller 7 input on channel 2 with controller value 127 will set loop #38 to
 volume 2.0 (200%).
@@ -67,16 +80,16 @@ It is also possible to create your own user variables. These can then be referen
 For example, the binding below will set trigger volume for loops across a range of notes. The binding checks to see that the MIDI note number matches the user variable "VAR_noterange". Since "VAR_noterange" is a range variable, this means that the binding will only trigger event "set-trigger-volume" if the note number is within the range specified by "VAR_noterange". 
 
   binding input="midikey" conditions="VAR_cutmode=1 and notenum=VAR_noterange and keydown=1"
-    output="set-trigger-volume"
-    parameters="loopid=notenum and vol=velocity/127"
+          output="set-trigger-volume"
+          parameters="loopid=notenum and vol=velocity/127"
 
 * Note that as of version 0.5pre3, FreeWheeling automatically indexes your bindings based on a hash key, so there is no need to specify wildcard cases (previously done with midikey="*").
 
 Another example... The binding:
 
   binding input="midikey" conditions="VAR_xferloop=1 and notenum=VAR_noterange and keydown=1"
-    output="move-loop"
-    parameters="oldloopid=VAR_xferidx and newloopid=notenum+VAR_loopid_pianostart"
+          output="move-loop"
+          parameters="oldloopid=VAR_xferidx and newloopid=notenum+VAR_loopid_pianostart"
 
 Checks these conditions:
 * Input event is a MIDI Key
