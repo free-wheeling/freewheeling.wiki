@@ -11,7 +11,8 @@
      Free Documentation License". -->
 
 
-  <span><</span>!-- Azerty keyboard Layout -->
+```
+  <!-- Azerty keyboard Layout -->
   
   <layout id="1" name="PC Keyboard" scale=".97,1.0" pos="0.00,0.00"
     label="0" elabel="1" show="0">
@@ -123,3 +124,4 @@
       <box outline="TBLR" pos="0.00,0.00, 0.10,0.10"/>
     </element>
   </layout>
+```

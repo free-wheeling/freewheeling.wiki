@@ -11,7 +11,8 @@
      Free Documentation License". -->
 
 
-  <span><</span>!-- BCF-2000 Layout -->
+```
+  <!-- BCF-2000 Layout -->
   
   <layout id="5" name="BCF2000" scale="0.35,0.45" pos="0.00,0.10"
     label="1" elabel="0" namepos="0.0,0.16" show="1">
@@ -80,3 +81,4 @@
       <box outline="TBLR" pos="0.00,0.00, 0.40,0.35"/>
     </element>
   </layout>
+```

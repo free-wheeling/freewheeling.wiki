@@ -11,7 +11,8 @@
      Free Documentation License". -->
 
 
-  <span><</span>!-- M-Audio Trigger Finger Layout -->
+```
+  <!-- M-Audio Trigger Finger Layout -->
   
   <layout id="4" name="TriggerFinger" scale="0.35,0.45" pos="0.00,0.075"
     label="1" elabel="0" namepos="0.0,0.16" show="0">
@@ -80,3 +81,4 @@
         <box outline="TBLR" pos="0.00,0.00, 0.20,0.20"/>
       </element>
   </layout>
+```

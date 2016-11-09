@@ -20,7 +20,8 @@ Underlying the configuration system is a robust language. You can do things like
 == What is XML? ==
 
 XML is used for a lot of things. It's just a way to markup (describe) a structured document. In this case, it's being used to describe how Freewheeling is configured but it could as well describe your 8-track collection or the price of tea in china. You should start by reading any beginner tutorial on XML to learn the basic syntax. In short, properly formatted XML is a hierarchical configuration of nested 'tags' of this form:
-  <span><</span>!-- this is a comment -->
+```
+  <!-- this is a comment -->
   <book title="Very Short Book">
     <chapter title="Very Short Chapter 1">
       <page>
@@ -37,6 +38,7 @@ XML is used for a lot of things. It's just a way to markup (describe) a structur
       <page>second page text</page>
     <chapter>
   </book>
+```
 Note that tags generally come in pairs (an opening tag and a closing tag) that differ only in the / in the closing tag and that nesting must be consistent (a page cannot start in one book and end in another). Singleton tags (like the ''header'' tag above and Freewheeling's ''declare'' and ''binding'' tags) must end with />. Bad things will happen when the syntax conventions are broken. XML syntax allows for extra parameters to be specified in addition to raw data. In the example above, the titles are parameters and is the page text is the data.
 
 == Event Driven Configuration ==

@@ -126,8 +126,8 @@ FreeWheeling has just been started.
 
 Subroutine is being invoked - counterpart of the "go-sub" output event.
 Usage example:
-
-  <span><</span>!-- This 'midicontroller' input event fires when a MIDI pedal is pressed.
+```
+  <!-- This 'midicontroller' input event fires when a MIDI pedal is pressed.
        As its output, it explicitly triggers a "go-sub" input event,
            passing it an event ID of 2 along with some arbitrary bits of data. -->
   <binding input="midicontroller" conditions="controlnum=VAR_footpedal_ctrl_num and
@@ -136,8 +136,9 @@ Usage example:
                                        param1=VAR_footpedal_mode and
                                        param2=controlval/127*VAR_footpedal_vol_max" />
   
-  <span><</span>!-- This binding declares a "go-sub" input that accepts a sub parameter equal to 2.
+  <!-- This binding declares a "go-sub" input that accepts a sub parameter equal to 2.
        Note that this event will produce no output unless all of the declared conditions are met.
        As its output, it changes the volume using the parameters passed into it. -->
   <binding input="go-sub" conditions="sub=2 and param1=VAR_inputs"
            output1="set-in-volume" parameters1="input=param1 and vol=param2" />
+```

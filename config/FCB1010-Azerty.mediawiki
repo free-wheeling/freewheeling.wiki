@@ -11,9 +11,10 @@
      Free Documentation License". -->
 
 
-  <span><</span>!-- FCB-1010 <-> Azerty Keyboard Mappings -->
+```
+  <!-- FCB-1010 <-> Azerty Keyboard Mappings -->
   
-  <span><</span>!-- The pedals on the FCB controler trigger the same loops as:
+  <!-- The pedals on the FCB controler trigger the same loops as:
             * (first layer:)  the q-z-s-e-d-r-f-t-g keys, and
             * (second layer:) the h-u-j-i-k-o-l-p-m keys.
         This makes sense on an azerty keyboard, since the keys are then ordered
@@ -26,42 +27,43 @@
         Pedal 10 is not assigned since I use it for something else
             (cancel/delete last recorded loop) -->
   
-  <span><</span>!-- First layer. LED shows 00. -->
+  <!-- First layer. LED shows 00. -->
   <binding input="midiprogramchange" conditions="programval=0"
-    output="trigger-loop" parameters="loopid=113"/> <span><</span>!-- Q -->
+    output="trigger-loop" parameters="loopid=113"/> <!-- Q -->
   <binding input="midiprogramchange" conditions="programval=5"
-    output="trigger-loop" parameters="loopid=122"/> <span><</span>!-- Z -->
+    output="trigger-loop" parameters="loopid=122"/> <!-- Z -->
   <binding input="midiprogramchange" conditions="programval=1"
-    output="trigger-loop" parameters="loopid=115"/> <span><</span>!-- S -->
+    output="trigger-loop" parameters="loopid=115"/> <!-- S -->
   <binding input="midiprogramchange" conditions="programval=6"
-    output="trigger-loop" parameters="loopid=101"/> <span><</span>!-- E -->
+    output="trigger-loop" parameters="loopid=101"/> <!-- E -->
   <binding input="midiprogramchange" conditions="programval=2"
-    output="trigger-loop" parameters="loopid=100"/> <span><</span>!-- D -->
+    output="trigger-loop" parameters="loopid=100"/> <!-- D -->
   <binding input="midiprogramchange" conditions="programval=7"
-    output="trigger-loop" parameters="loopid=114"/> <span><</span>!-- R -->
+    output="trigger-loop" parameters="loopid=114"/> <!-- R -->
   <binding input="midiprogramchange" conditions="programval=3"
-    output="trigger-loop" parameters="loopid=102"/> <span><</span>!-- F -->
+    output="trigger-loop" parameters="loopid=102"/> <!-- F -->
   <binding input="midiprogramchange" conditions="programval=8"
-    output="trigger-loop" parameters="loopid=116"/> <span><</span>!-- T -->
+    output="trigger-loop" parameters="loopid=116"/> <!-- T -->
   <binding input="midiprogramchange" conditions="programval=4"
-    output="trigger-loop" parameters="loopid=103"/> <span><</span>!-- G -->
+    output="trigger-loop" parameters="loopid=103"/> <!-- G -->
   
-  <span><</span>!-- Second layer, accessed by pressing the "up" pedal". LED shows "01". -->
+  <!-- Second layer, accessed by pressing the "up" pedal". LED shows "01". -->
   <binding input="midiprogramchange" conditions="programval=10"
-    output="trigger-loop" parameters="loopid=104"/> <span><</span>!-- H -->
+    output="trigger-loop" parameters="loopid=104"/> <!-- H -->
   <binding input="midiprogramchange" conditions="programval=15"
-    output="trigger-loop" parameters="loopid=117"/> <span><</span>!-- U -->
+    output="trigger-loop" parameters="loopid=117"/> <!-- U -->
   <binding input="midiprogramchange" conditions="programval=11"
-    output="trigger-loop" parameters="loopid=106"/> <span><</span>!-- J -->
+    output="trigger-loop" parameters="loopid=106"/> <!-- J -->
   <binding input="midiprogramchange" conditions="programval=16"
-    output="trigger-loop" parameters="loopid=105"/> <span><</span>!-- I -->
+    output="trigger-loop" parameters="loopid=105"/> <!-- I -->
   <binding input="midiprogramchange" conditions="programval=12"
-    output="trigger-loop" parameters="loopid=107"/> <span><</span>!-- K -->
+    output="trigger-loop" parameters="loopid=107"/> <!-- K -->
   <binding input="midiprogramchange" conditions="programval=17"
-    output="trigger-loop" parameters="loopid=111"/> <span><</span>!-- O -->
+    output="trigger-loop" parameters="loopid=111"/> <!-- O -->
   <binding input="midiprogramchange" conditions="programval=13"
-    output="trigger-loop" parameters="loopid=108"/> <span><</span>!-- L -->
+    output="trigger-loop" parameters="loopid=108"/> <!-- L -->
   <binding input="midiprogramchange" conditions="programval=18"
-    output="trigger-loop" parameters="loopid=112"/> <span><</span>!-- P -->
+    output="trigger-loop" parameters="loopid=112"/> <!-- P -->
   <binding input="midiprogramchange" conditions="programval=14"
-    output="trigger-loop" parameters="loopid=109"/> <span><</span>!-- M -->
+    output="trigger-loop" parameters="loopid=109"/> <!-- M -->
+```

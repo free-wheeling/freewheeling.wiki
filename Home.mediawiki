@@ -1,3 +1,6 @@
+<!-- NOTE: 'Home.mediwiki' is an exact copy of 'Main Page.mediawiki'   -->
+<!-- NOTE: 'Home.mediwiki' and all symlinks are needed only for GitHub -->
+
 <!-- Copyright (c) 2005-2011 JP Mercury
      Copyright (c) 2011, 2016 bill-auger
 
@@ -11,9 +14,14 @@
      Free Documentation License". -->
 
 
-[[freewheeling-logo-1.jpg | 48px | middle]]'''Freewheeling is live looper software.'''
-This wiki enables the Freewheeling community to collaborate on documentation. The main Freewheeling website can be found at:
-http://freewheeling.sourceforge.net/
+__NOTOC__
+
+<table><tr>
+  <td><img src="wiki/freewheeling-logo-1.jpg" /></td>
+  <td>'''Freewheeling is live looper software.'''<br />
+    This wiki enables the Freewheeling community to collaborate on documentation.
+    The main Freewheeling website can be found at: http://freewheeling.sourceforge.net/</td>
+</tr></table>
 
 == Introduction to Freewheeling ==
 
@@ -98,8 +106,3 @@ It is highly recommended that you install at least the 'kxstudio-default-setting
 * Submit your interfaces and layouts for specific hardware to the [[Configurations]] article
 * Submit screen casts demonstrating you interfaces or the advanced features of freewheeling
 * Submit audio/video creations to the [[Music made with Freewheeling]] article.
-
-
-----
-<!-- mediawiki footer -->
-This wiki is available, modifiable, and shareable under the [[LICENSE.txt | GNU Free Documentation License]].
