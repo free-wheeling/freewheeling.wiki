@@ -18,9 +18,10 @@
 
 If your OS does not have Freewheeling in their repos you may still be able to download an installer package (.deb, .rpm, PKGBUILD, ebuild) for your system. See the [[OS Specific Packages]] page.  If not you can always compile freewheeling on most every GNU/Linux system.
 
+
 == Compiling ==
 
-Packaging takes time, so the versions tend to lag a bit. If you need badly the last bleeding-edge version read on ...
+Packaging, testing, and distribution take time, so downstream versions tend to lag a bit. If you need badly the last bleeding-edge version read on ...
 
 === Prerequisites ===
 
@@ -65,6 +66,7 @@ If they complain, run:
 
 To launch Freewheeling from the command line, run:
   fweelin
+
 
 == Troubleshooting ==
 

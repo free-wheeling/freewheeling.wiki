@@ -66,5 +66,5 @@ It should be mentioned that some distros have incorperated Freewheeling into the
 * [https://www.dyne.org/software/dynebolic/ Dynebolic] - Portable GNU/Linux-Libre distro for multimedia authoring, playback, live performance, and broadcasting
 * RFC: a lean and mean 'fweelinix' Live CD with a lowlatency kernel pre-configured for realtime jack and freewheeling in kiosk-mode on-boot - this would be a great way to make it easy to try freewheeling while avoiding the *nix learning curve
 
-'''OS'S with Freewheeling pre-installed''' (OS installation required - setup in ~30 minutes + ~20 minutes download)
+'''Distros with Freewheeling pre-installed''' (OS installation required - setup in ~30 minutes + ~20 minutes download)
 * (add your favorites here)

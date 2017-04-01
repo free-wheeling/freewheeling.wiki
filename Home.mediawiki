@@ -1,6 +1,3 @@
-<!-- NOTE: 'Home.mediwiki' is an exact copy of 'Main Page.mediawiki'   -->
-<!-- NOTE: 'Home.mediwiki' and all symlinks are needed only for GitHub -->
-
 <!-- Copyright (c) 2005-2011 JP Mercury
      Copyright (c) 2011, 2016 bill-auger
 
@@ -13,6 +10,9 @@
      A copy of the license is included in the section entitled "GNU
      Free Documentation License". -->
 
+<!-- NOTE: 'Home.mediwiki' is an exact copy of 'Main Page.mediawiki'   -->
+<!-- NOTE: 'Home.mediwiki' and all symlinks are needed only for GitHub -->
+
 
 __NOTOC__
 
@@ -22,6 +22,7 @@ __NOTOC__
     This wiki enables the Freewheeling community to collaborate on documentation.
     The main Freewheeling website can be found at: http://freewheeling.sourceforge.net/</td>
 </tr></table>
+
 
 == Introduction to Freewheeling ==
 
@@ -43,12 +44,13 @@ Freewheeling allows us to build repetitive grooves by sampling and directing loo
 
 === Technical Details ===
 
-Freewheeling runs under GNU/Linux (PC/Mac) and Mac OS X (PPC/Intel) using the [http://http://jackaudio.org Jack Audio Connection Kit], and is Free and Open Source Software, released under the GNU GPL license. The ChangeLog is a good resource, because all major new features have been documented there. It is humble enough to run on modest hardware but can take advantage of the gobs of RAM on modern machines as well. The only limits are your imagination.
+Freewheeling runs under GNU/Linux (PC/Mac) and Mac OS X (PPC/Intel) using the [http://jackaudio.org Jack Audio Connection Kit], and is Free and Open Source Software, released under the GNU GPL license. The ChangeLog is a good resource, because all major new features have been documented there. It is humble enough to run on modest hardware but can take advantage of the gobs of RAM on modern machines as well. The only limits are your imagination.
 
 '''Focus on the ideation process:'''
 * Freewheeling empowers the trance of immediate creativity by bringing us into a circular process. Time is utterly relative, and we are freed from the future-oriented mindset of product sequencing. If inspiration flows, later arranging and editing on a timeline can be done with other tools.
 
 See the [[Technical Features]].
+
 
 == Getting Started ==
 
@@ -57,11 +59,12 @@ See the [[Technical Features]].
 Pre-compiled Freewheeling binaries are available for several of today's popular operating systems. If you prefer using your favorite graphical package manager (such as synaptic) or your distro's Add/Remove Software Control Panel, search for a package named ''freewheeling'' or ''fweelin''.
 
 * Install one of the [[OS Specific Packages]] - (recommended)
-* Debian, KxStudio, Mint, and Ubuntu users can download the sourecs with their package manager: - (advanced)
+* or, [https://github.com/free-wheeling/freewheeling/releases Download] a tarball - (advanced)
+* or, Debian, KxStudio, Mint, and Ubuntu users can download the sourecs with your package manager: - (advanced)
   apt source freewheeling
-* Checkout the latest svn snapshot - (advanced)
-  svn checkout http://freewheeling.svn.sourceforge.net/svnroot/freewheeling
-* or, [http://sourceforge.net/projects/freewheeling/files/freewheeling/ Download] a tarball - (advanced)
+* or, Checkout the latest git master - (advanced)
+  git clone https://notabug.org/freewheeling/freewheeling.git
+  git clone https://github.com/free-wheeling/freewheeling.git
 
 === Installing ===
 * [[OS Specific Packages]] - (recommended)
@@ -76,13 +79,9 @@ Pre-compiled Freewheeling binaries are available for several of today's popular 
 === Troubleshooting and Support ===
 * [[FAQS]] - Freeq-wheely Asked Questions
 * [[Known Issues]] - Resolutions to common pitfalls, snags, and glitches (notice i did not say bugs)
-* [[Freewheeling Users Mailing List]] - If you're looking for help with Freewheeling, your question may already be answered there. If not, feel free to join the mailing list and ask your question to the community.
-* [[Freewheeling Users Mailing List | Bug Reporting]] - Please reports bugs to the mailing list: https://sourceforge.net/p/freewheeling/mailman/freewheeling-user/ .
-* [[Freewheeling Users Mailing List | Feature Requests]] - Please join the mailing list: https://sourceforge.net/p/freewheeling/mailman/freewheeling-user/ .
-<!-- sourceforge tools
-* [[https://sourceforge.net/p/freewheeling/bugs/ | Bug Reporting]] - Please open a ticket on the sourceforge issue tracker: https://sourceforge.net/p/freewheeling/bugs/ .
-* [[https://sourceforge.net/p/freewheeling/discussion/ | Feature Requests]] - There is an open discussion forum on sourceforge: https://sourceforge.net/p/freewheeling/discussion/ .
--->
+* [[Freewheeling Users Mailing List]] - If you're looking for help with Freewheeling, your question may already be answered there. If not, feel free to [https://lists.sourceforge.net/lists/listinfo/freewheeling-user join the mailing list] and ask your question to the community
+* [https://lists.sourceforge.net/lists/listinfo/freewheeling-user Feature Requests] - Please join the 'freewheeling-user' mailing list
+* [https://github.com/free-wheeling/freewheeling/issues Bug Reporting] - Please reports bugs on the GitHub issue tracker or the [https://notabug.org/freewheeling/freewheeling/issues NotABug issue tracker]
 
 === Using ===
 * [[Quick Start Guide]] - handy defaults for the impatient user
@@ -92,8 +91,9 @@ Pre-compiled Freewheeling binaries are available for several of today's popular 
 * [[Tips and Tricks for Studio and Live Use]]
 NOTE: You'll also need JACK and a way to configure it (such as qJackCtl or Cadence).
 A very easy way to setup a GNU/Linux audio workstation is by installing the Ubuntu-based [http://kxstudio.linuxaudio.org/Downloads KxStudio Operating System].
-Debian (and derrivatives such as Ubuntu and Mint) can transform their system into KxStudio simply by adding the [http://kxstudio.linuxaudio.org/Repositories KxStudio repos] and installing the 'kxstudio-meta-all' package.
+Debian (and derrivatives such as Ubuntu and Mint) can transform their system into KxStudio simply by adding the [http://kxstudio.linuxaudio.org/Repositories KxStudio repos] and installing the 'kxstudio-meta-all' package (or 'kxstudio-meta-audio' for just the pro-audio programs).
 It is highly recommended that you install at least the 'kxstudio-default-settings' package which optimizes your system performance for real-time audio use.
+
 
 == The Freewheeling Community ==
 
@@ -104,5 +104,5 @@ It is highly recommended that you install at least the 'kxstudio-default-setting
 === How can I help? ===
 * Submit or edit wiki articles
 * Submit your interfaces and layouts for specific hardware to the [[Configurations]] article
-* Submit screen casts demonstrating you interfaces or the advanced features of freewheeling
-* Submit audio/video creations to the [[Music made with Freewheeling]] article.
+* Submit screen-casts demonstrating your interfaces or the advanced features of freewheeling
+* Submit audio/video creations to the [[Music made with Freewheeling]] article
