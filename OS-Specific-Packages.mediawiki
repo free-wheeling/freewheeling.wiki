@@ -13,54 +13,33 @@
 
 This article describes how to install freewheeling binaries on several common operating systems.
 
-''NOTE: this page is very outdated and needs attention.''<br />
-''TODO: verify package install on each listed system.''<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;''* Debian and Ubuntu still distribute Freewheeling''<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;''* PlanetCCRMA has Freeweeling in FC14 repo - is this still viable?''<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;''* Freewheeling on Arch is problematic due to gnutls/openssl conflict - OK on parabola''
+== ArchLinux, Parabola, Manjaro ==
+  sudo pacman -S freewheeling
 
-== Debian, KxStudio, Mint, Ubuntu ==
-''NOTE: KxStudio, Mint, and Ubuntu enable 'universe' repository''
+== Debian, Deepin, Devuan, KaliLinux, KxStudio, Mint, Pardus, Parrot, PureOS, Raspbian, Trisquel, Ubuntu ==
+''NOTE: Ubuntu derivatives, enable the 'universe' repository''
   sudo apt-get install freewheeling
 
-== Fedora ==
-''NOTE: third-party repositories are required (unsupported)''
-  RPMFUSION_URL=http://sdownload1.rpmfusion.org
-  CCRMA_URL=http://ccrma.stanford.edu/planetccrma/mirror/fedora/linux/planetccrma/14
-  FEDORA_VERSION=$(rpm -E %fedora)
-  REPO1_PKG=$RPMFUSION_URL/free/fedora/rpmfusion-free-release-$FEDORA_VERSION.noarch.rpm
-  REPO2_PKG=$RPMFUSION_URL/nonfree/fedora/rpmfusion-nonfree-release-$FEDORA_VERSION.noarch.rpm
-  FWEE32_PKG=$CCRMA_URL/i386/fweelin-0.6-1.fc14.ccrma.i686.rpm
-  FWEE64_PKG=$CCRMA_URL/x86_64/fweelin-0.6-1.fc14.ccrma.x86_64.rpm
-  [ "`uname -m`" == "x86_64" ] && FWEELIN_PKG=$FWEE64_PKG || FWEELIN_PKG=$FWEE32_PKG
-  su -c "dnf install $REPO1_PKG $REPO2_PKG $REPO3_PKG"
-  su -c "dnf install $FWEELIN_PKG"
+== NixOs ==
+  nix-env -iA nixpkgs.freewheeling
 
-== ArchLinux, Parabola ==
-  wget https://raw.githubusercontent.com/free-wheeling/freewheeling/master/packaging/PKGBUILD
-  makepkg -si
+== PLD ==
+  sudo poldek -i freewheeling
 
-== Mac ==
-''TODO: (does a mac installer still exist?)''
-* [http://sourceforge.net/projects/freewheeling/files/freewheeling/ Download] an installer
-* get jackpilot from http://www.jackosx.com/
+== Rosa ==
+  urpmi freewheeling
 
-== OpenSuse ==
-''TODO: (is freewheeling in any suse reopo?)''
-  su -c 'zypper install freewheeling'
+== Source Mage ==
+  cast freewheeling
 
-== Gentoo ==
-''TODO: (is this v0.6.ebuild still available?)''
-  emerge freewheeling
-
-== Other ==
+== Others ==
 
 === My OS is not Listed ===
 If your OS has Freewheeling in their repos, please do let us know or add it above (appending the distro name to one of the existing categories if the install instructions are the same).
 If your OS does not have Freewheeling in their repos, a package from one of the distos listed above may be compatible with your system. If you have success with this approach, please do let us know or add it above; or else, there are still options. Freewheeling will [[Compiling|compile]] from source on most operating systems, although in the worst case, you may need to configure third-party repositories for your system or download the [[Dependencies|dependencies]] and compile them each manually. If compiling is too much trouble or not possible on your operating system, you can always use a Live CD (ideally one that has Freewheeling pre-installed), or install one of the operating systems listed above, such as KxStudio.
 
 === Live CD's and OS's that include Freewheeling pre-installed ===
-It should be mentioned that some distros have incorperated Freewheeling into their releases and some have ready-to-use zero-install bootable Live CDs. With a Live CD you can use freewheeling on any computer, anytime, anywhere without installing anything or making any changes to that computer. With such a Live CD (or USB memory stick) in hand, the amount of time it takes to get Freewheeling working on most any computer is only the amount of time it take for that computer to boot.
+It should be mentioned that some pro-audio distros have incorperated Freewheeling into their releases and some have ready-to-use zero-install bootable Live CDs. With a Live CD you can use freewheeling on any computer, anytime, anywhere without installing anything or making any changes to that computer. With such a Live CD (or USB memory stick) in hand, the amount of time it takes to get Freewheeling working on most any computer is only the amount of time it take for that computer to boot.
 
 '''Live CD's with Freewheeling pre-installed''' (No installation required - setup in <5 minutes + ~20 minutes download)
 * [https://www.dyne.org/software/dynebolic/ Dynebolic] - Portable GNU/Linux-Libre distro for multimedia authoring, playback, live performance, and broadcasting

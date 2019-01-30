@@ -11,10 +11,9 @@
      Free Documentation License". -->
 
 
-For your reference, here is a table that lists keyboard key #s and
-the corresponding key name (keysym).
-
-When referring to keys in the XML config files, use the name given in the second column.
+For your reference, here is a table that lists the individual PC keyboard button
+values and each corresponding keysym. When referring to keys in the XML config files,
+use the name given in the second column.
 
  008 - backspace
  009 - tab

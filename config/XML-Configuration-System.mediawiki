@@ -11,7 +11,7 @@
      Free Documentation License". -->
 
 
-This same information can be found in your ~/.fweelin/config-help.txt file ''TODO: (is this correct loc?)'' when FreeWheeling is installed and also in the ./src/ dir of the Freewheeling source code.
+This same information can be found in your ~/.fweelin/config-help.txt file when FreeWheeling is installed and also in the ./src/ dir of the Freewheeling source code.
 
 == Reference Tables ==
 
@@ -28,16 +28,22 @@ Each binding has two parts:
 * 1) Which input event and conditions trigger the binding?
 * 2) Which output event(s) are generated and what parameters are set for those events?
 
-For example:
+For example, the following 'key' input event binding is triggered when the escape key is pressed:
 
   binding: input="key" conditions="key=escape and keydown=1"
            output="exit-freewheeling"
 
-Is triggered when the escape key is pressed. The key must match "escape" and keydown must match "1" (the key is pressed, not released). The event generated under these conditions is "exit-freewheeling". No parameters are set.
+The name after 'key=' must match one of the valid keysyms in the 'PC Keyboard Keysyms' table.
+
+The number after 'keydown=' indicates whether to trigger when the key is either: pressed (1), or released (0).
+
+The output event generated under these conditions is 'exit-freewheeling'; and the end result will be that the FreeWheeling program will stop and exit whenever the escape key is pressed.
+
+Output events can accept or require extra parameters via the 'parameters=' attribute; though the 'exit-freewheeling' output event is one that does not.
 
 === Dynamic Parameters ===
 
-In the above table of input events, you can see that there are different input types that can trigger events. It's possible to use simple expressions in your bindings to dynamically check conditions and assign parameters. 
+In the table of input events, you can see that there are different input types that can trigger events. It's possible to use simple expressions in your bindings to dynamically check conditions and assign parameters.
 
 For example: This binding is for a MIDI keyboard with volume faders that transmit on different MIDI channels. Here, the volume faders are being used to fade loop levels:
 
@@ -45,8 +51,7 @@ For example: This binding is for a MIDI keyboard with volume faders that transmi
           output="set-loop-amplifier"
           parameters="loopid=midichannel+36 and amp=controlval/127*2"
 
-This binding is triggered when MIDI controller 7 (volume) changes are received on channels 0-15. Event "set-loop-amplifier" is generated (to change the volume of a given loop). The loop given is "midichannel+36". The volume to set the loop to is "controlval/127*2". So, a MIDI controller 7 input on channel 2 with controller value 127 will set loop #38 to
-volume 2.0 (200%).
+This binding is triggered when MIDI controller 7 (volume) changes are received on channels 0-15. Event "set-loop-amplifier" is generated (to change the volume of a given loop). The loop given is "midichannel+36". The volume to set the loop to is "controlval/127*2". So, a MIDI controller 7 input on channel 2 with controller value 127 will set loop #38 to volume 2.0 (200%).
 
 The example shows how input parameters, such as MIDI channel and controller value, can be referenced in your bindings along with simple algebra (+ - / *). 
 
