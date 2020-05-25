@@ -11,6 +11,13 @@
      Free Documentation License". -->
 
 
-None at the moment - ty :)
+=== Wayland ===
+Wayland can not run freewheeling out-of-the-box on some systems. If you have this problem, ensure that 'xwayland' compatibility is installed, and start freewheeling like so:
 
+```
+$ SDL_VIDEODRIVER=x11 fweelin
+```
+
+
+=== Bugs ===
 If you happen to find a bug in the Freewheeling program, please send a message to the [[Freewheeling Users Mailing List]].
