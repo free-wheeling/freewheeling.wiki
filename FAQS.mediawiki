@@ -11,7 +11,7 @@
      Free Documentation License". -->
 
 
-== How can I startup certain aspects of FW automatically each time? ==
+=== How can I startup certain aspects of FW automatically each time? ===
 
 This can be done, but it's actually not the variables that determine whether the app is in full screen, or the layout mode, etc. The variables are simply user defined values. To achieve the effect you're looking for, you have to use the variables to trigger system events such as 'video-full-screen'.
 
@@ -47,3 +47,12 @@ You can trigger all your startup calls in the 'startup' binding like so:
            output5="go-sub" parameters5="sub=0"/>
 ```
 You can see that if VAR_mercurymode is 1, on startup a bunch of variables are set and subroutine 0 is called (output5="go-sub" at the bottom). Subroutine 0 is defined above, and causes different layouts to be selected and configured. You can simply remove the conditions="VAR_mercurymode=1" and add your own event triggers to the subroutine 0-- one for setting full screen, another to set your layout, etc.
+
+
+
+=== Freewheeling won't start on my Wayland desktop ===
+Wayland can not run freewheeling out-of-the-box on some systems. If you have this problem, ensure that 'xwayland' compatibility is installed, and start freewheeling like so:
+
+```
+$ SDL_VIDEODRIVER=x11 fweelin
+```
