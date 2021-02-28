@@ -13,15 +13,30 @@
 
 This article describes how to install freewheeling binaries on several common operating systems.
 
-== ArchLinux, Parabola, Manjaro ==
+== ArchLinux, Manjaro, Parabola ==
   sudo pacman -S freewheeling
 
-== Debian, Deepin, Devuan, KaliLinux, KxStudio, Mint, Pardus, Parrot, PureOS, Raspbian, Trisquel, Ubuntu ==
+== Debian, Deepin, Devuan, Pardus, PureOS, Raspbian, Trisquel, Ubuntu ==
 ''NOTE: Ubuntu derivatives, enable the 'universe' repository''
   sudo apt-get install freewheeling
 
+== fedora ==
+  dnf install dnf-plugins-core
+  dnf copr enable dbranchini/freewheeling
+  dnf install freewheeling
+or:
+  FEDORA_RELEASE=Fedora_Rawhide # eg: Fedora_Rawhide, Fedora_32
+  dnf config-manager --add-repo https://download.opensuse.org/repositories/home:bill-auger/$FEDORA_RELEASE/home:bill-auger.repo
+  dnf install freewheeling
+
 == NixOs ==
   nix-env -iA nixpkgs.freewheeling
+
+== OpenSuse ==
+  OPENSUSE_RELEASE=openSUSE_Tumbleweed # eg: openSUSE_Tumbleweed, openSUSE_Leap_15.2
+  zypper addrepo https://download.opensuse.org/repositories/home:bill-auger/$OPENSUSE_RELEASE/home:bill-auger.repo
+  zypper refresh
+  zypper install freewheeling
 
 == PLD ==
   sudo poldek -i freewheeling
