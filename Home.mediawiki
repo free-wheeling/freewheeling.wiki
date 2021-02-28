@@ -27,7 +27,7 @@ __NOTOC__
 
 == Introduction to Freewheeling ==
 
-[[wiki/freewheeling-scrot.png|link=]]
+<img src="wiki/freewheeling-scrot.png" />
 
 === Free and Open Source Audio Tool for Live Looping ===
 Freewheeling provides a highly configurable, intuitive, and fluid user interface for instrumentalists to capture audio loops in real-time. Best way to understand Freewheeling?? [http://freewheeling.sourceforge.net/shots.shtml See and hear it] in action. [http://freewheeling.sourceforge.net/video/fw-demo1.avi Demo Video].
