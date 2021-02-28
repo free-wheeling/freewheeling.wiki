@@ -57,15 +57,18 @@ See the [[Technical Features]].
 
 === Downloading ===
 
+==== Ready-to-se Binaries ====
 Pre-compiled Freewheeling binaries are available for several of today's popular operating systems. If you prefer using your favorite graphical package manager (such as synaptic) or your distro's Add/Remove Software Control Panel, search for a package named ''freewheeling'' or ''fweelin''.
-
 * Install one of the [[OS Specific Packages]] - (recommended)
-* or, [https://github.com/free-wheeling/freewheeling/releases Download] a tarball - (advanced)
-* or, Debian, KxStudio, Mint, and Ubuntu users can download the sourecs with your package manager: - (advanced)
+
+==== Source Code ====
+* [https://github.com/free-wheeling/freewheeling/releases Download] a source-ball - (advanced)
+* or, Debian/Ubuntu users can get the sourecs via the package manager: - (advanced)
   apt source freewheeling
-* or, Checkout the latest git master - (advanced)
-  git clone https://notabug.org/freewheeling/freewheeling.git
+* or, Checkout the latest git master branch - (advanced)
   git clone https://github.com/free-wheeling/freewheeling.git
+  git clone https://notabug.org/freewheeling/freewheeling.git
+  git clone https://pagure.io/freewheeling.git
 
 === Installing ===
 * [[OS Specific Packages]] - (recommended)
